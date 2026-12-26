@@ -1,1 +1,55 @@
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2194652.197807787!2d100.2165392984375!3d4.801075399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3034b5fc2f44401d%3A0xa2d9d6f05cfe5ad2!2sPerak!5e1!3m2!1sms!2smy!4v1798276597247!5m2!1sms!2smy" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web GIS Pelancongan Perak</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f7f4;
+        }
+
+        header {
+            background: #174d35;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>WEB GIS PELANCONGAN NEGERI PERAK</h1>
+    <p>Peta Interaktif Negeri Perak</p>
+</header>
+
+<div class="container">
+    <h2>Peta Negeri Perak</h2>
+
+    <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2194652.197807787!2d100.2165392984375!3d4.801075399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3034b5fc2f44401d%3A0xa2d9d6f05cfe5ad2!2sPerak!5e1!3m2!1sms!2smy!4v1798276597247!5m2!1sms!2smy"
+    allowfullscreen=""
+    loading="lazy">
+    </iframe>
+
+</div>
+
+</body>
+</html>
